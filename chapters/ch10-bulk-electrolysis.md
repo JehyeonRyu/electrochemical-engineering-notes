@@ -12,32 +12,32 @@
     2. **Cyclic chronopotentiometry**: 환원 ↔ 산화 전류 번갈아 → **이차전지 충방전 평가**에 사용
 
 ## 2. 정전위 전해
-- 환원 $O + ne^- \rightarrow R$, **교반 조건**
-- (−) 방향으로 전위 이동 → 표면 O 농도 감소 → 확산층(두께 $\delta$, 교반으로 일정) 내 기울기 ↑ → 결국 $C_O(0) = 0$ → **한계 전류**
+- 환원 $`O + ne^- \rightarrow R`$, **교반 조건**
+- (−) 방향으로 전위 이동 → 표면 O 농도 감소 → 확산층(두께 $`\delta`$, 교반으로 일정) 내 기울기 ↑ → 결국 $`C_O(0) = 0`$ → **한계 전류**
 
 $$i_l = nFAm_OC_O^*,\qquad m_O = \frac{D_O}{\delta_O}\ (\text{물질전달계수})$$
 
 - 전해가 계속되면
-  1. bulk 농도 $C_O^*$ 감소 → **한계 전류 감소**
-  2. 평형 전위 (Nernst, $C_O^*/C_R^*$ ↓) → **음(−)의 방향으로 이동**
+  1. bulk 농도 $`C_O^*`$ 감소 → **한계 전류 감소**
+  2. 평형 전위 (Nernst, $`C_O^*/C_R^*`$ ↓) → **음(−)의 방향으로 이동**
 
 ### 고정 전위에서 전류의 시간 변화
-용액 부피 $V$, O 소모 속도 = 전류:
+용액 부피 $`V`$, O 소모 속도 = 전류:
 
 $$-V\frac{dC_O^*(t)}{dt} = \frac{i(t)}{nF} = Am_OC_O^*(t)$$
 
 $$\Rightarrow\ C_O^*(t) = C_O^*(0)e^{-pt},\qquad \boxed{i(t) = i(0)\,e^{-pt}},\quad p = \frac{m_OA}{V}$$
 
-- 전류가 **지수적으로 감소** → 효율적 전해: $A/V$ ↑, $m_O$ ↑ (강한 교반)
-- 전류를 시간 적분 → 총 전하량 $Q$ → **Faraday 법칙** $Q = nFN$ 에 대입 → **반응 전자 수 $n$** 결정 (= **전량 분석, coulometry**)
+- 전류가 **지수적으로 감소** → 효율적 전해: $`A/V`$ ↑, $`m_O`$ ↑ (강한 교반)
+- 전류를 시간 적분 → 총 전하량 $`Q`$ → **Faraday 법칙** $`Q = nFN`$ 에 대입 → **반응 전자 수 $`n`$** 결정 (= **전량 분석, coulometry**)
 
 ## 3. 정전류 전해
 - 예: 교반된 Fe²⁺ 수용액을 정전류로 산화 — 시간별 전류–전위 곡선
   1. Fe²⁺ 감소 → **한계 전류 감소**
   2. 1.4 V 이상에서 **물 산화 (O₂ 발생)** 부반응
-- 고정 전류 $i_{fixed}$에서 전위 변화
-  - $t_1 \sim t_3$: $i_{fixed} < i_L$ → 전위가 $E_1 \rightarrow E_3$로 **서서히** (+) 이동
-  - $t_4$: $i_L < i_{fixed}$ → 반응물만으로 전류를 감당 못 함 → 전위가 $E_4$로 **급상승**, 물 산화 시작
+- 고정 전류 $`i_{fixed}`$에서 전위 변화
+  - $`t_1 \sim t_3`$: $`i_{fixed} < i_L`$ → 전위가 $`E_1 \rightarrow E_3`$로 **서서히** (+) 이동
+  - $`t_4`$: $`i_L < i_{fixed}`$ → 반응물만으로 전류를 감당 못 함 → 전위가 $`E_4`$로 **급상승**, 물 산화 시작
 - 부반응이 생기면 **전류 효율** ↓
 
 $$\text{전류 효율} = \frac{\text{목적 반응에 쓰인 전하량}}{\text{총 통과 전하량}}\times100\%$$
@@ -53,4 +53,4 @@ $$\text{전류 효율} = \frac{\text{목적 반응에 쓰인 전하량}}{\text{�
 $$Q = i \times t$$
 
 ## ✅ 핵심 키워드
-bulk electrolysis, 정전위/정전류 전해, 한계 전류, 물질전달계수, $i(t) = i(0)e^{-pt}$, coulometry, 정전류/cyclic chronopotentiometry, galvanostatic charge–discharge, 전류 효율, mediator, 충전/방전 용량
+bulk electrolysis, 정전위/정전류 전해, 한계 전류, 물질전달계수, $`i(t) = i(0)e^{-pt}`$, coulometry, 정전류/cyclic chronopotentiometry, galvanostatic charge–discharge, 전류 효율, mediator, 충전/방전 용량
